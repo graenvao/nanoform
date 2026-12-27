@@ -1,7 +1,7 @@
 # NANOFORM · The architecture of a cell
 
 **Research workstation · Revo**  
-Explore registered electron micrographs and annotation geometry, then examine where a frozen 3D mitochondrial segmentation model failed. Start with [offline launch](#open-the-packaged-build). Choose Case study for the illustrated account.
+Explore registered electron micrographs and annotation geometry, then examine where a frozen 3D mitochondrial segmentation model failed. Start with the [live demo](https://graenvao.github.io/nanoform/), or use the [offline launch](#open-the-packaged-build). Choose Case study for the illustrated account.
 
 ![Kidney crop with aligned EM](dist/shots/atlas.webp)
 
