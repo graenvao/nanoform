@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>NANOFORM — The Architecture of a Cell</title></head>
+<body>
+<script>
+const query=new URLSearchParams(location.search)
+document.body.className=['errors','study'].includes(query.get('view'))?query.get('view'):query.has('sample')?'explorer':'home'
+</script>
+<a class="jump" href="#content-start">Skip navigation</a>
+<header>
+<a id="brand" href="./"><strong><svg viewBox="0 0 42 42" id="logo"></svg>NANOFORM</strong></a>
+<nav aria-label="Workbench">
+<a id="atlas-nav" href="?sample=crop162"><i data-lucide="box"></i>3D Atlas</a>
+<a id="review-nav" href="?view=errors&sample=kidney"><i data-lucide="scan-line"></i>Model review</a>
+<button id="compare" title="Compare the two CellMap crops">Compare</button>
+<a id="study-nav" href="?view=study">Case study</a>
+</nav>
+<div class="row"><button id="source" aria-label="Source"><i data-lucide="info"></i><span>Methods</span></button><button class="solid" id="export"><i data-lucide="download"></i>Export</button></div>
+</header>
+<div id="content-start" tabindex="-1"></div>
+<div id="evaluation" role="main"></div>
+<div id="study" role="main"></div>
+<main id="instrument">
+<section>
+<div id="stage"></div>
+<div class="intro">
+<small><span></span> CELLULAR ULTRASTRUCTURE &nbsp; / &nbsp; 01—03</small>
+<h1>The architecture<br>of a <em>cell.</em></h1>
+<p>Explore organelles in 3D, then follow the electron micrographs to see where a segmentation model misses mitochondria.</p>
+<div class="actions"><a class="enter" href="?sample=crop162">Open 3D atlas <i data-lucide="box"></i></a><a class="story" href="?view=study">Read the study →</a></div>
+</div>
+<div class="model-note"><small>FIG. 01</small>Mouse kidney · 800 nm field<br><span>Drag to rotate</span></div>
+<div class="library">
+<a href="?sample=crop162"><img src="./data/crop162/mid.png" alt=""><div><small>01 &nbsp; / &nbsp; CELLMAP</small><h2>Mouse kidney</h2>7 structures · 4 nm grid</div><span>→</span></a>
+<a href="?sample=cos"><img src="./data/cos/mid.png" alt=""><div><small>02 &nbsp; / &nbsp; CELLMAP</small><h2>COS-7</h2>Mitochondria · 4 nm grid</div><span>→</span></a>
+<a href="?view=errors&sample=hela"><img src="./frozen/hela.png" alt=""><div><small>03 &nbsp; / &nbsp; EMPIAR</small><h2>HeLa</h2>External test · 15 nm grid</div><span>→</span></a>
+</div>
+<div id="views"><button data-view="xy">XY</button><button data-view="xz">XZ</button><button data-view="yz">YZ</button></div>
+<div class="caption"><button id="switch" title="Switch sample"><small id="tag">VOLUME ATLAS</small>⌄</button><h1 id="specimen">Mouse kidney</h1><div id="sub"></div></div>
+<button class="square" id="full" title="Expand viewport"><i data-lucide="maximize"></i></button>
+<div class="tools"><button id="reset" title="Reset camera"><i data-lucide="scan"></i></button><button id="probe" title="Select a surface point or click an EM pixel" aria-pressed="false">Probe</button><button id="plane"><i data-lucide="layers-2"></i>Slice plane</button><button id="cut"><i data-lucide="slice"></i>Cutaway</button></div>
+<div id="message" role="status">Loading volume…</div>
+<div class="foot"><span id="renderer"></span><span id="hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom</span></div>
+</section>
+<aside>
+<div id="modes" role="group" aria-label="Atlas tools"><button data-mode="atlas">Inspect</button><button data-mode="proximity">Proximity</button><button data-mode="morphology">Morphology</button></div>
+<div id="analysis"></div>
+<article id="ortho">
+<div class="row"><h2><i data-lucide="scan-line"></i><span id="kind">Orthoslice</span></h2><button id="contour" hidden aria-pressed="false" title="Outline visible annotations">Contours</button></div>
+<div id="slice"><canvas tabindex="0" aria-label="XY slice. Arrow keys move the probe."></canvas><span id="cursor" hidden></span><b id="scale"></b><button id="enlarge" class="square" title="Enlarge slice"><i data-lucide="expand"></i></button></div>
+<div class="row"><label for="z">Z position</label><output id="depth"></output></div>
+<input id="z" type="range" min="0" aria-label="Z position"><div id="coords">Click a pixel to locate it in 3D.</div><output id="reading"></output>
+</article>
+<article><div class="row"><h2><i data-lucide="layers"></i>Structures</h2><button id="all">Show all</button></div><div id="layers"></div><p id="overlap"></p></article>
+<article id="slab"><small>MITOBENCH &nbsp; / &nbsp; 03</small><h2>Mitochondrial segmentation</h2><p id="coverage"></p><a id="review-link" href="?view=errors&sample=kidney">Inspect the test region →</a></article>
+</aside>
+</main>
+<dialog><form method="dialog"><button aria-label="Close"><i data-lucide="x"></i></button></form><div id="content"></div></dialog>
+<script type="module" src="./main.js"></script></body></html>

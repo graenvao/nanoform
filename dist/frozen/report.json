@@ -1,0 +1,167 @@
+{
+  "checkpoint": "4eafdcd8a166a1567cb4cfb8cbc22e93dcf7b02134919890d0511677fb324481",
+  "protocol": "d09effcc9d1d8f92673d61a5aaf3a9975a5e95b1e2fee7bd80d80f20d98c9466",
+  "threshold": 0.75,
+  "normalization": {
+    "kidney": [
+      132.642871875,
+      22.555176930747717
+    ],
+    "cos": [
+      128.96674303886218,
+      14.758848286996868
+    ],
+    "hela": [
+      130.4027308654785,
+      18.29420880064888
+    ]
+  },
+  "training_voxels": [
+    2560000,
+    3993600
+  ],
+  "numpy": "2.5.5",
+  "python": "3.12.14",
+  "tifffile": "2026.12.12",
+  "parity": {
+    "kidney": {
+      "disagreements": 0,
+      "voxels": 1600000
+    },
+    "cos": {
+      "disagreements": 0,
+      "voxels": 512000
+    }
+  },
+  "results": {
+    "kidney": {
+      "model": {
+        "tp": 74534,
+        "fp": 47021,
+        "fn": 34602,
+        "tn": 1443843,
+        "predicted_fraction": 0.075971875,
+        "precision": 0.6131709925548106,
+        "recall": 0.6829460489664272,
+        "dice": 0.6461803884850298,
+        "iou": 0.4773016899658677
+      },
+      "foreground": {
+        "tp": 109136,
+        "fp": 1490864,
+        "fn": 0,
+        "tn": 0,
+        "predicted_fraction": 1.0,
+        "precision": 0.06821,
+        "recall": 1.0,
+        "dice": 0.12770897108246507,
+        "iou": 0.06821
+      },
+      "background": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 109136,
+        "tn": 1490864,
+        "predicted_fraction": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "dice": 0.0,
+        "iou": 0.0
+      },
+      "dice_delta": 0.5184714174025647,
+      "truth_fraction": 0.06821,
+      "total": 1600000,
+      "seconds": 4.838412128996424,
+      "min_abs_probability_margin": 5.364418029785156e-07,
+      "prediction_sha256": "e4a93cb0cb06f0185ae21d7c5c4df193884dc07b180afe1a41419cc76d869413",
+      "truth_sha256": "422d01bcb5400044c2604fcfefb25039f21ac7d54fa0452db9b74a617ee47caa",
+      "em_sha256": "60a0385e20c8fffe132a1caf798e0b6bb5c9541083faf4cd2d609b96e6fce882"
+    },
+    "cos": {
+      "model": {
+        "tp": 124,
+        "fp": 503,
+        "fn": 59261,
+        "tn": 1540112,
+        "predicted_fraction": 0.000391875,
+        "precision": 0.19776714513556617,
+        "recall": 0.0020880693777890038,
+        "dice": 0.00413250683196694,
+        "iou": 0.002070531659096981
+      },
+      "foreground": {
+        "tp": 59385,
+        "fp": 1540615,
+        "fn": 0,
+        "tn": 0,
+        "predicted_fraction": 1.0,
+        "precision": 0.037115625,
+        "recall": 1.0,
+        "dice": 0.07157470990758624,
+        "iou": 0.037115625
+      },
+      "background": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 59385,
+        "tn": 1540615,
+        "predicted_fraction": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "dice": 0.0,
+        "iou": 0.0
+      },
+      "dice_delta": -0.06744220307561931,
+      "truth_fraction": 0.037115625,
+      "total": 1600000,
+      "seconds": 4.838959335000254,
+      "min_abs_probability_margin": 2.205371856689453e-06,
+      "prediction_sha256": "8cf5b3ffe82f5b796317f597bd4bcc63eff167c8007d14414bc913dceafa4f5c",
+      "truth_sha256": "a0227046d2e16f0ce5012618486bab76dcab76697af03727b7d3904808ee3105",
+      "em_sha256": "d3a2f2c538b30db51fdc3113a1c0dccea8a5c5caba3749b809b4dd0627c741cb"
+    },
+    "hela": {
+      "model": {
+        "tp": 37991,
+        "fp": 33829,
+        "fn": 1054358,
+        "tn": 15651038,
+        "predicted_fraction": 0.004280805587768555,
+        "precision": 0.5289752158173211,
+        "recall": 0.03477917771701169,
+        "dice": 0.06526715622903548,
+        "iou": 0.03373445405610836
+      },
+      "foreground": {
+        "tp": 1092349,
+        "fp": 15684867,
+        "fn": 0,
+        "tn": 0,
+        "predicted_fraction": 1.0,
+        "precision": 0.06510907411575317,
+        "recall": 1.0,
+        "dice": 0.12225804041676448,
+        "iou": 0.06510907411575317
+      },
+      "background": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1092349,
+        "tn": 15684867,
+        "predicted_fraction": 0.0,
+        "precision": null,
+        "recall": 0.0,
+        "dice": 0.0,
+        "iou": 0.0
+      },
+      "dice_delta": -0.056990884187729005,
+      "truth_fraction": 0.06510907411575317,
+      "total": 16777216,
+      "seconds": 66.16033949499979,
+      "min_abs_probability_margin": 7.152557373046875e-07,
+      "prediction_sha256": "bc8a07b5c0a4c303fecf58feac554057476a51d6c01a7df443752ded0bff5b6c",
+      "truth_sha256": "f954d296966843c9df8d375ab0bf462c679191af2705715205294b0036d4ba76",
+      "em_sha256": "98b56c9ef2924e1272a8a07609efd9fc48704d4ccf53bc391b13909525fb09ef"
+    }
+  }
+}

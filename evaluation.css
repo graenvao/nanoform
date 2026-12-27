@@ -1,0 +1,71 @@
+#evaluation{height:calc(100dvh - 74px);min-height:610px;display:grid;grid-template-columns:minmax(0,1fr) clamp(324px,26vw,408px);--quiet:#9eafbb}
+#evaluation[hidden]{display:none}
+#evaluation .ev-notice{margin:auto;grid-column:1/-1;max-width:90%;overflow-wrap:anywhere}
+#evaluation .ev-notice button{background:#263943;color:var(--mint);margin:14px 0}
+#evaluation .ev-lab{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:18px;padding:clamp(16px,2vw,34px);min-width:0;background:radial-gradient(ellipse at 35% 40%,#162733,#080e14 66%)}
+#evaluation :is(.ev-top,.ev-row,.ev-bottom,.ev-plane-head){display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#evaluation h1{font-size:clamp(23px,2.2vw,36px);margin:4px 0 0}
+#evaluation small{font:11px var(--mono);color:var(--mint)}
+#evaluation .ev-modes{display:flex;align-items:center;border:1px solid var(--line);background:#0d151d;border-radius:10px;padding:4px}
+#evaluation .ev-modes button{font-size:12px;white-space:nowrap;padding:9px 12px}
+#evaluation .ev-modes button[aria-pressed=true]{background:#1c3b3c;color:var(--mint)}
+#evaluation .ev-grid{min-height:0;display:grid;grid-template-columns:minmax(0,1.94fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px}
+#evaluation .ev-plane{display:grid;grid-template-rows:36px minmax(0,1fr) 30px;min-width:0;background:#0e161f;border:1px solid #27343e;border-radius:12px;padding:0 11px}
+#evaluation .ev-major{grid-column:1;grid-row:1/span 2}
+#evaluation .ev-plane-head{font:11px var(--mono);flex-wrap:nowrap}
+#evaluation .ev-plane-head button{font:13px var(--mono);padding:5px 4px;color:var(--mint)}
+#evaluation .ev-plane-head span{color:var(--quiet);font-size:15px}
+#evaluation .ev-plane-head output{font:11px var(--mono);color:#bdc8d2}
+#evaluation .ev-window{display:grid;place-items:center;container-type:size;grid-template-columns:100%;grid-template-rows:100%;border-radius:5px;background:radial-gradient(#18232b .8px,transparent .9px) center/16px 16px,#070d12}
+#evaluation .ev-frame{position:relative}
+#evaluation canvas{display:block;width:100%;height:100%;image-rendering:pixelated;cursor:crosshair;touch-action:none}
+#evaluation canvas:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+#evaluation .ev-hair{pointer-events:none;position:absolute;inset:0;overflow:hidden;filter:drop-shadow(0 1px 1px #040b13)}
+#evaluation .ev-hair:before,#evaluation .ev-hair:after{content:'';position:absolute;background:#ffedb5;pointer-events:none}
+#evaluation .ev-hair:before{width:1px;top:0;bottom:0;left:var(--u);transform:translateX(-50%)}
+#evaluation .ev-hair:after{height:1px;left:0;right:0;top:var(--v);transform:translateY(-50%)}
+#evaluation .ev-ruler{pointer-events:none;text-align:center;position:absolute;bottom:5%;left:5%;font:10px var(--mono);display:flex;justify-content:center;white-space:nowrap;color:white;border-bottom:2px solid white;filter:drop-shadow(0 1px 2px black);text-shadow:0 1px 2px black;padding-bottom:2px}
+#evaluation .ev-plane input{margin:0 auto;align-self:center;width:95%;height:3px}
+#evaluation .ev-bottom{color:var(--quiet);font:11px var(--mono)}
+#evaluation #ev-legend{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:#dde7ee}
+#evaluation i[style*="--tone"]{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--tone);margin-right:6px}
+#evaluation .ev-panel{min-width:0;overflow:auto;background:#0e151d;border-left:1px solid var(--line)}
+#evaluation .ev-block{padding:20px clamp(16px,1.6vw,27px);border-bottom:1px solid var(--line)}
+#evaluation #ev-sample{max-width:70%;font-weight:600;font-family:inherit;font-size:13px;background:#131f28;padding:8px 12px;border:1px solid #35434d;border-radius:8px;color:white}
+#evaluation .ev-block p{margin:10px 0;font-size:12px;color:var(--quiet);line-height:1.58}
+#evaluation .ev-block a{font-size:12px;text-underline-offset:4px}
+#evaluation #ev-dois a{display:block;font:11px var(--mono);margin:8px 0}
+#evaluation .ev-row button{color:var(--mint);font-size:12px;padding:6px 0 6px 8px}
+#evaluation #ev-voxel{background:#080f16;border:1px solid var(--line);border-radius:8px;font:12px/1.85 var(--mono);padding:10px 14px;margin:7px 0 12px}
+#evaluation #ev-voxel div:last-child{color:var(--quiet)}
+#evaluation .ev-score{font:12px var(--mono);color:var(--quiet)}
+#evaluation #ev-dice{font:34px var(--mono);letter-spacing:-.07em;color:white}
+#evaluation .ev-track{background:#27333f;height:5px;position:relative;border-radius:4px;margin:9px 0 13px}
+#evaluation .ev-track i{display:block;background:var(--mint);height:100%;border-radius:4px}
+#evaluation .ev-track b{position:absolute;top:-4px;background:#f6d99a;width:2px;height:13px}
+#evaluation .ev-metrics{display:grid;grid-template-columns:repeat(3,1fr);font-size:12px;color:var(--quiet);gap:6px;margin:16px 0}
+#evaluation .ev-metrics output{display:block;color:#f1f6ff;font:14px var(--mono);margin-top:3px}
+#evaluation .ev-count{width:100%;padding:11px 1px;justify-content:flex-start;color:#dbe4ec;gap:4px;font-size:12px;border-top:1px solid var(--line);border-radius:0}
+#evaluation .ev-count output{margin-left:auto;padding-right:6px;color:white;font:12px var(--mono)}
+@media(max-width:1050px){#evaluation .ev-lab{padding:14px;gap:12px}#evaluation .ev-grid{gap:8px;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}#evaluation .ev-plane{padding:0 7px}}
+@media(max-width:850px){
+#evaluation{height:auto;display:block;min-height:calc(100svh - 104px)}
+#evaluation .ev-panel{border-left:0;border-top:1px solid var(--line)}
+#evaluation .ev-grid{height:clamp(470px,72svh,770px)}
+#evaluation .ev-notice{padding:26px 0}
+}
+@media(max-width:600px){
+#evaluation .ev-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.68fr) minmax(0,1fr);height:clamp(475px,140vw,730px)}
+#evaluation .ev-major{grid-row:1;grid-column:1/span 2}
+#evaluation .ev-plane-head output{font-size:10px}
+#evaluation .ev-plane-head{gap:0}
+#evaluation .ev-modes{width:100%;justify-content:space-between}
+#evaluation .ev-modes button{font-size:11px;padding:9px 5px}
+#evaluation .ev-bottom>span{display:none}
+#evaluation .ev-lab{padding:14px 10px}
+#evaluation .ev-plane{grid-template-rows:30px minmax(0,1fr) 30px}
+#evaluation .ev-ruler{font-size:9px}
+}
+#evaluation .ev-hair{background:radial-gradient(circle at var(--u) var(--v),transparent 0 5px,#fff0bf 5.5px 6.5px,transparent 7px)}
+#evaluation .ev-ruler{left:50%;transform:translateX(-50%)}
+#evaluation .ev-count svg{width:12px;height:12px;margin-left:4px;color:var(--quiet)}
